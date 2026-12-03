@@ -6,6 +6,8 @@
 
 Připravuje otázky s dohledatelnou oporou v učivu. Lze použít v Gemini Notebook. Prompt v Markdownu je určený učitelům.
 
+[Animace ve WebM](docs/preview.webm)
+
 ## Použití
 
 1. Otevřete [český prompt](cs/banka-otazek-z-uciva.md) a vložte ho do chatu s AI.
@@ -18,7 +20,7 @@ Otázky, učitelský klíč s odkazy do podkladů a tabulka pro případný impo
 
 ## Rozsah a stav
 
-Prompt pomáhá s učitelskou kontrolou. Konečné rozhodnutí i ověření výstupu patří učiteli. Návrh čeká na schválení a doplnění údajů o testování v jednotlivých modelech.
+Prompt pomáhá s učitelskou kontrolou. Konečné rozhodnutí i ověření výstupu patří učiteli. Údaje o testování v jednotlivých modelech čekají na potvrzení autora.
 
 ## Podklady
 
