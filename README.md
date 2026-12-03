@@ -2,7 +2,7 @@
 
 # Source-grounded question bank
 
-![Cover illustration for Source-grounded question bank](docs/preview.svg)
+![Cover illustration for Source-grounded question bank](docs/preview.gif)
 
 Builds questions traceable to teaching materials. It can be used in Gemini Notebook. This Markdown prompt is for teachers.
 

@@ -2,7 +2,7 @@
 
 # Banka otázek z učiva
 
-![Ilustrace k promptu Banka otázek z učiva](docs/preview.svg)
+![Ilustrace k promptu Banka otázek z učiva](docs/preview.gif)
 
 Připravuje otázky s dohledatelnou oporou v učivu. Lze použít v Gemini Notebook. Prompt v Markdownu je určený učitelům.
 
