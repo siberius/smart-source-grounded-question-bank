@@ -6,6 +6,8 @@
 
 Builds questions traceable to teaching materials. It can be used in Gemini Notebook. This Markdown prompt is for teachers.
 
+[WebM preview](docs/preview.webm)
+
 ## Use
 
 1. Open the [English prompt](en/source-grounded-question-bank.md) and paste it into your AI chat.
@@ -18,7 +20,7 @@ Questions, a teacher key with source locations and a table for optional import.
 
 ## Scope and status
 
-The prompt guides a teacher's review. Final classroom decisions and verification remain with the teacher. This draft awaits approval and model-level testing records.
+The prompt guides a teacher's review. Final classroom decisions and verification remain with the teacher. Model-level testing records are pending.
 
 ## Data
 
